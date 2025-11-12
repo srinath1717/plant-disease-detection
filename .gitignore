@@ -1,0 +1,14 @@
+# Virtual environment
+.venv/
+
+# Python cache files
+__pycache__/
+
+# Model files
+models/
+
+# Saved models
+*.h5
+
+# Temporary images
+temp*.jpg
